@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MemeStream111</string>
+
+    <!-- Google Sign-In Client ID -->
+    <string name="default_web_client_id">
+        760238034542-uq2tigq5s7nf96e2ejiqs9d8j2j6j7cc.apps.googleusercontent.com
+    </string>
+</resources>

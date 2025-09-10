@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "760238034542",
+    "project_id": "memestream-e1798",
+    "storage_bucket": "memestream-e1798.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760238034542:android:d3d4926d03c08e1ab7e07f",
+        "android_client_info": {
+          "package_name": "com.example.memestream111"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "760238034542-dovlomkl9m0aoacop3pg9pgr8p681cqd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.memestream111",
+            "certificate_hash": "1d0fd2984e77b83939b8acbd1153c2a3caa4b785"
+          }
+        },
+        {
+          "client_id": "760238034542-uq2tigq5s7nf96e2ejiqs9d8j2j6j7cc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoFwk3TpMehOMhyk1oRHY610xXQA3MU-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "760238034542-uq2tigq5s7nf96e2ejiqs9d8j2j6j7cc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
